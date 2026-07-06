@@ -1,0 +1,4 @@
+# One host selector per line. Nicknames, IPs, wildcards, and @groups are supported.
+SITEA.ROOM01.PDU001
+SITEA.ROOM01.PDU002
+@room01
